@@ -1,0 +1,7 @@
+pandas
+requests
+python-dotenv
+thefuzz
+tqdm
+streamlit>=1.32
+streamlit-autorefresh
